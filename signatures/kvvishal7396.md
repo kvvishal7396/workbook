@@ -1,6 +1,6 @@
 # Your Name
 
-- **GitHub:** @your-github-username
+- **GitHub:** @kvvishal7396
 - **Batch:** 2026
-- **I'm here to:** one honest line about what you want from open source
-- **One thing I've built:** a link, or "nothing yet" — both are fine
+- **I'm here to:I want open source to stay open, sustainable, and welcoming for newcomers.
+- **One thing I've built:https://github.com/kvvishal7396/codelens
